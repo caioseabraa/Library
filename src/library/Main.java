@@ -15,8 +15,8 @@ public class Main {
 	
 	public static void main(String[] args) {
 		Scanner key = new Scanner(System.in);
-		String listChoices[] = {"Mostrar lista de Livros Cadastrados", "Adicionar Livro", "Remover Livro Cadastrado", "Sair"};
-		boolean exit = true;
+		String listChoices[] = {"Mostrar lista de Livros Cadastrados", "Adicionar Livro", "Remover Livro", "Sair"};
+		boolean exit = false;
 		System.out.println("BEM VINDO AO LIBRARY");
 		System.out.println("---------------------");
 		
@@ -25,8 +25,14 @@ public class Main {
 			System.out.print("Sua escolha: ");
 			int cho = key.nextInt();
 			
+			if (!key.hasNextInt()) {
+			    System.out.println("Digite um número!");
+			    key.next(); 
+			    continue;
+			}
+			
 			if (cho < 1 || cho > listChoices.length) {
-				System.out.print("Entrada inválida, Tente novamente!");
+				System.out.println("Entrada inválida, Tente novamente!");
 				continue;
 			}
 			
@@ -40,13 +46,13 @@ public class Main {
 					case 3:
 						break;
 					case 4:
-						exit = false;
+						exit = true;
 						break;
 					default:
 						System.out.print("Erro!");
 						break;
 				}
-				if (exit == false) {
+				if (exit == true) {
 					break;
 				}
 			}
