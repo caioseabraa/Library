@@ -50,7 +50,7 @@ public class Main {
 						exit = true;
 						break;
 					default:
-						System.out.print("Erro!");
+						System.out.println("Erro!");
 						break;
 				}
 				if (exit == true) {
