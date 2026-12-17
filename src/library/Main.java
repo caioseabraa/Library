@@ -23,13 +23,14 @@ public class Main {
 		while(true) {
 			menu(listChoices);
 			System.out.print("Sua escolha: ");
-			int cho = key.nextInt();
 			
 			if (!key.hasNextInt()) {
 			    System.out.println("Digite um número!");
 			    key.next(); 
 			    continue;
 			}
+			
+			int cho = key.nextInt();
 			
 			if (cho < 1 || cho > listChoices.length) {
 				System.out.println("Entrada inválida, Tente novamente!");
