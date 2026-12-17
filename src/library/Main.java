@@ -25,6 +25,12 @@ public class Main {
 		Scanner key = new Scanner(System.in);
 		String listChoices[] = {"Mostrar lista de Livros Cadastrados", "Adicionar Livro", "Remover Livro", "Sair"};
 		boolean exit = false;
+		
+		String author[] = new String [100];
+		double price[] = new double [100];
+		String name[] = new String [100];
+		int total = 0;
+		
 		System.out.println("BEM VINDO AO LIBRARY");
 		System.out.println("---------------------");
 		
