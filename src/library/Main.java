@@ -10,8 +10,16 @@ public class Main {
 		for (String v : a) {
 			System.out.println(c+"-"+v);
 			c++;
+		}}
+		
+	static void listBooks (String names[], String authors[], double prices[], int total) {
+		for (int i = 0; i < total; i++) {
+			System.out.println((i+1)+"-" +names[i]+"-"+authors[i]+"-"+prices[i]);
 		}
 	}
+		
+	
+	
 	
 	public static void main(String[] args) {
 		Scanner key = new Scanner(System.in);
@@ -41,6 +49,12 @@ public class Main {
 				switch (cho) {
 				
 					case 1:
+						if (total == 0) {
+							System.out.println("Não há livros cadastrados!");
+						}
+						else {
+							listBooks(name,author,price,total);
+						}
 						break;
 					case 2:
 						break;
