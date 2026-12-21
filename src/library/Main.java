@@ -63,6 +63,19 @@ public class Main {
 						}
 						break;
 					case 2:
+						if (total == name.length) {
+							System.out.println("Limite Excedido");
+						}
+						key.nextLine();
+						System.out.printf("Limite de Livros é: %d\n", 100-total);
+						System.out.print("Digite o nome do livro: ");
+						name[total] = key.nextLine();
+						System.out.print("Digite o nome do autor: ");
+						author[total] = key.nextLine();
+						System.out.print("Digite o preço do livro: ");
+						price[total] = key.nextDouble();
+						total++;
+						System.out.println("Livro Cadastrado!");
 						break;
 					case 3:
 						break;
