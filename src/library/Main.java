@@ -14,7 +14,9 @@ public class Main {
 		
 	static void listBooks (String names[], String authors[], double prices[], int total) {
 		for (int i = 0; i < total; i++) {
+		
 			System.out.println((i+1)+"-" +names[i]+"-"+authors[i]+"-"+prices[i]);
+			
 		}
 	}
 		
@@ -80,6 +82,30 @@ public class Main {
 						System.out.println("Livro Cadastrado!");
 						break;
 					case 3:
+						if (name.length == 0) {
+							System.out.println("Não há livros cadastrados!");
+							break;
+						}
+						
+						listBooks(name,author,price,total);
+						System.out.print("Digite o Id do livro a ser removido: ");
+						if (!key.hasNextInt()) {
+						    System.out.println("Digite um número!");
+						    key.next(); 
+						    break;
+						}
+						int esc = key.nextInt();
+						if (esc > total || esc < 1) {
+							System.out.println("Entrada Invalida!, tente novamente");
+							break;
+						}
+						for (int i = esc - 1; i < total-1; i++) {
+							name[i] = name[i+1];
+							author[i] = author[i+1];
+							price[i] = price[i+1];
+						}
+						total--;
+						System.out.println("Livro removido com sucesso!");
 						break;
 					case 4:
 						exit = true;
