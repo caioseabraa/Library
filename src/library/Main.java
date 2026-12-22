@@ -50,6 +50,7 @@ public class Main {
 			
 			if (cho < 1 || cho > listChoices.length) {
 				System.out.println("Entrada inválida, Tente novamente!");
+				System.out.printf("\n");
 				continue;
 			}
 			
@@ -59,10 +60,12 @@ public class Main {
 					case 1:
 						if (total == 0) {
 							System.out.println("Não há livros cadastrados!");
+							System.out.printf("\n");
 							break;
 						}
 						else {
 							listBooks(name,author,price,total);
+							System.out.printf("\n");
 						}
 						break;
 					case 2:
@@ -87,10 +90,12 @@ public class Main {
 						price[total] = key.nextDouble();
 						total++;
 						System.out.println("Livro Cadastrado!");
+						System.out.printf("\n");
 						break;
 					case 3:
 						if (total == 0) {
 							System.out.println("Não há livros cadastrados!");
+							System.out.printf("\n");
 							break;
 						}
 						
@@ -104,6 +109,7 @@ public class Main {
 						int esc = key.nextInt();
 						if (esc > total || esc < 1) {
 							System.out.println("Entrada Invalida!, tente novamente");
+							System.out.printf("\n");
 							break;
 						}
 						for (int i = esc - 1; i < total-1; i++) {
@@ -113,14 +119,17 @@ public class Main {
 						}
 						total--;
 						System.out.println("Livro removido com sucesso!");
+						System.out.printf("\n");
 						break;
 					case 4:
 						exit = true;
 						break;
 					default:
 						System.out.println("Erro!");
+						System.out.printf("\n");
 						break;
 				}
+				System.out.printf("\n");
 				if (exit == true) {
 					break;
 				}
