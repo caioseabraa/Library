@@ -82,7 +82,7 @@ public class Main {
 						System.out.println("Livro Cadastrado!");
 						break;
 					case 3:
-						if (name.length == 0) {
+						if (total == 0) {
 							System.out.println("Não há livros cadastrados!");
 							break;
 						}
