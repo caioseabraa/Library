@@ -13,6 +13,7 @@ public class Main {
 		}}
 		
 	static void listBooks (String names[], String authors[], double prices[], int total) {
+		System.out.println("ID-NOME-AUTOR-R$");
 		for (int i = 0; i < total; i++) {
 		
 			System.out.println((i+1)+"-" +names[i]+"-"+authors[i]+"-"+prices[i]);
