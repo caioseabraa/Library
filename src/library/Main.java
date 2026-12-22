@@ -77,6 +77,13 @@ public class Main {
 						System.out.print("Digite o nome do autor: ");
 						author[total] = key.nextLine();
 						System.out.print("Digite o preço do livro: ");
+						
+						if (!key.hasNextDouble()) {
+						    System.out.println("Digite um preço válido!");
+						    key.next(); 
+						    break;
+						}
+						
 						price[total] = key.nextDouble();
 						total++;
 						System.out.println("Livro Cadastrado!");
