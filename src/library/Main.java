@@ -57,6 +57,7 @@ public class Main {
 					case 1:
 						if (total == 0) {
 							System.out.println("Não há livros cadastrados!");
+							break;
 						}
 						else {
 							listBooks(name,author,price,total);
@@ -65,6 +66,7 @@ public class Main {
 					case 2:
 						if (total == name.length) {
 							System.out.println("Limite Excedido");
+							break;
 						}
 						key.nextLine();
 						System.out.printf("Limite de Livros é: %d\n", 100-total);
